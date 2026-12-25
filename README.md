@@ -1,31 +1,8 @@
-# OnscripterYuri for Yoghourt
+# ONScripter Runtime for Yoghourt
 
-The ONScripter runtime of [Yoghourt](https://github.com/p1zz1cat0/Yoghourt), a visual novel launcher for macOS.
+English | [简体中文](README.zh-CN.md) | [日本語](README.ja.md)
 
-This fork supports macOS on Apple silicon only. For Windows, Linux, Android, web and RetroArch, use the upstream project, [YuriSizuku/OnscripterYuri](https://github.com/YuriSizuku/OnscripterYuri).
+This fork of [OnscripterYuri](https://github.com/YuriSizuku/OnscripterYuri) provides the ONScripter runtime for [Yoghourt](https://github.com/p1zz1cat0/Yoghourt).
 
-## Build
-
-Run this command at the root of the Yoghourt repository:
-
-``` bash
-./build onscripter
-```
-
-`Runtime.lock.json` in that repository pins the dependencies.
-
-## Usage
-
-``` bash
-./onsyuri --root /path/to/game --save-dir /path/to/save --font /path/to/default.ttf --enc:sjis
-```
-
-Run `./onsyuri --help` for all options.
-
-## Credits
-
-Based on [OnscripterYuri](https://github.com/YuriSizuku/OnscripterYuri) by YuriSizuku and [ONScripter-Jh](https://github.com/jh10001/ONScripter-Jh) by jh10001.
-
-## License
-
-GPL-2.0-or-later. See [LICENSE](LICENSE).
+The source files in `src/onsyuri/macos/` are licensed under the [MPL-2.0](https://github.com/p1zz1cat0/Yoghourt/blob/main/LICENSE).
+See [LICENSE](LICENSE) for the remaining license terms.
